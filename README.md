@@ -26,6 +26,8 @@ Computer Science student with a strong interest in software development and prob
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
+---
+
 ### Projects
 
 * **[University Projects](https://github.com/CatarinaRodrigues04/university-projects)**
