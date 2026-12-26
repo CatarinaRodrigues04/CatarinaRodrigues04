@@ -26,8 +26,6 @@ Computer Science student with a strong interest in software development and prob
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
----
-
 ### Projects
 
 * **[University Projects](https://github.com/CatarinaRodrigues04/university-projects)**
@@ -35,3 +33,14 @@ Computer Science student with a strong interest in software development and prob
 
 * **[Personal Projects](https://github.com/CatarinaRodrigues04/personal-projects)**
   Work outside of coursework, focused on exploring new technologies, automating tasks, and personal interests.
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=CatarinaRodrigues04&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=CatarinaRodrigues04&theme=dracula&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</div>
+
+---
